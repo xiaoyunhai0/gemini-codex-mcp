@@ -58,6 +58,8 @@
 
 ## 🔄 推荐工作流 (Gemini 视角)
 
+> 💡 **提示**: 详细的 Gemini 协作规范、Prompt 策略及多智能体交互指南，请务必阅读 [GEMINI.md](GEMINI.md)。
+
 1. **分析与澄清**: 和用户用中文澄清需求，确定要修改的文件。
 2. **调用 Codex**: 
    - 将需求翻译为清晰的 **英文 Prompt**。
@@ -83,4 +85,4 @@
 - **解决**: 确保 PowerShell 设置了 UTF-8 编码 (`$OutputEncoding = [Console]::InputEncoding = [Console]::OutputEncoding = New-Object System.Text.UTF8Encoding`)。
 
 ## LICENSE
-MIT
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
