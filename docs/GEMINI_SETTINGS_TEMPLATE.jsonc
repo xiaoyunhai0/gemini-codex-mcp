@@ -1,0 +1,18 @@
+﻿// 复制到 .gemini/settings.json 时，请按需修改 --from 的路径或改成 Git URL
+{
+  "mcp": {
+    "allowed": ["codex"]
+  },
+  "mcpServers": {
+    "codex": {
+      "command": "uvx",
+      "args": [
+        "--from",
+        "git+https://github.com/xiaoyunhai0/gemini-codex-mcp.git",
+        "geminicodexmcp"
+      ],
+      "timeout": 600000,
+      "trust": true
+    }
+  }
+}
