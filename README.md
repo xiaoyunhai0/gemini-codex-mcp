@@ -58,7 +58,7 @@
 
 ## 🔄 推荐工作流 (Gemini 视角)
 
-> 💡 **提示**: 详细的 Gemini 协作规范、Prompt 策略及多智能体交互指南，请务必阅读 [GEMINI.md](GEMINI.md)。
+> 💡 **提示**: 详细的 Gemini 协作规范、Prompt 策略及多智能体交互指南，请务必阅读 [GEMINI.md](GEMINI.md)。(Codex的[AGENTS.md](AGENTS.md))
 
 1. **分析与澄清**: 和用户用中文澄清需求，确定要修改的文件。
 2. **调用 Codex**: 
